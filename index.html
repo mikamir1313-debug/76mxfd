@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מאחורי המסכה – מקורות</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="אוסף סרטים, סדרות, שירים, ציורים וצילומים על הפער בין התדמית החיצונית לבין מי שאנחנו באמת.">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&family=Karantina:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#c5cab3;--ink:#22262b;--card:#f4efe1;--back:#e8b73a;--acc:#b3261e;--sh:rgba(0,0,0,.28);color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f251f;--ink:#ece6d3;--card:#2e342c;--back:#c99a2e;--acc:#e0574a;--sh:rgba(0,0,0,.6)}}
+:root[data-theme="dark"]{--bg:#1f251f;--ink:#ece6d3;--card:#2e342c;--back:#c99a2e;--acc:#e0574a;--sh:rgba(0,0,0,.6)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Heebo,Arial,sans-serif;background-image:radial-gradient(var(--sh) 1px,transparent 1px);background-size:22px 22px}
+header{text-align:center;padding:48px 16px 20px}
+h1{font-family:Karantina,Heebo,sans-serif;font-size:clamp(56px,12vw,120px);margin:0;line-height:.9;letter-spacing:2px}
+h1 span{color:var(--acc)}
+header p{max-width:560px;margin:14px auto 0;font-size:18px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px;max-width:1150px;margin:0 auto;padding:30px 20px 60px}
+.card{height:320px;cursor:pointer;border:0;background:none;padding:0;font:inherit;color:inherit;text-align:inherit}
+.card:nth-child(3n){transform:rotate(1.6deg)}.card:nth-child(3n+1){transform:rotate(-1.4deg)}.card:nth-child(3n+2){transform:rotate(.6deg)}
+.in{position:relative;width:100%;height:100%}
+.card.flip .f{display:none}
+.card:not(.flip) .b{display:none}
+.cp{align-self:flex-start;font:inherit;font-size:13px;font-weight:700;background:#22262b;color:#fff;border:0;border-radius:4px;padding:3px 10px;cursor:pointer}
+.u{display:block;direction:ltr;text-align:left;font-size:11px;opacity:.75;word-break:break-all;max-height:30px;overflow:hidden}
+.f,.b{position:absolute;inset:0;border-radius:6px;padding:18px;box-shadow:4px 6px 0 var(--sh);display:flex;flex-direction:column;overflow:hidden}
+.f{background:var(--card);border:2px solid var(--ink);justify-content:space-between}
+.f::before{content:"";position:absolute;top:-8px;left:50%;width:70px;height:20px;margin-left:-35px;background:var(--back);opacity:.8;transform:rotate(-3deg)}
+.type{font-size:13px;font-weight:700;color:var(--acc)}
+.f h2{font-size:26px;margin:6px 0;line-height:1.15;font-weight:900}
+.by{font-size:14px;opacity:.75}
+.hint{font-size:12px;opacity:.6}
+.b{background:var(--back);color:#22262b;border:2px solid #22262b;justify-content:space-between;font-size:14px;line-height:1.5}
+.b a{align-self:flex-start;color:#22262b;font-weight:700;border-bottom:2px solid #22262b;text-decoration:none}
+footer{text-align:center;padding:0 16px 40px;font-size:14px;opacity:.7}
+</style>
+</head>
+<body>
+<header>
+<h1>מאחורי ה<span>מסכה</span></h1>
+<p>כמה מההתנהגות שלנו היא אנחנו, וכמה היא תפאורה? אוסף של סרטים, שירים, ציורים וצילומים שמראים את הפער בין התדמית שמציגים כלפי חוץ לבין מי שאנחנו באמת. כדאי ללחוץ על כרטיס כדי להפוך אותו.</p>
+</header>
+<main class="grid" id="g"></main>
+<footer>לחצי על כרטיס כדי להפוך אותו · בכרטיסים שבהם הקישור הוא חיפוש, מדובר בחיפוש ולא בעמוד ישיר</footer>
+<script>
+var Y=function(q){return "https://www.youtube.com/results?search_query="+encodeURIComponent(q)};
+var H=function(q){return "https://he.wikipedia.org/w/index.php?search="+encodeURIComponent(q)};
+var D=[
+["ספר","הגל","מורטון רו","רומן נוער על מורה להיסטוריה שמלמד תלמידים על גרמניה הנאצית ומקים בכיתה תנועה בשם הגל, עם משמעת, סיסמאות ושייכות. התלמידים נסחפים מהר, והתנועה יוצאת משליטה. הספר מבוסס על ניסוי אמיתי בתיכון בקליפורניה.","https://he.wikipedia.org/wiki/%D7%94%D7%92%D7%9C_(%D7%A1%D7%A4%D7%A8)"],
+["קומיקס","School Bus Graveyard","RED","קומיקס אימה לנוער שהתחיל כווב־טון. אשלין, נערה בודדה, ומספר תלמידים מקללים בטיול כיתה, ובכל לילה הם מוצאים את עצמם בעולם מפחיד עם רוחות רפאים. כדי לשרוד הם צריכים לסמוך אחד על השני, ואשלין, שאוהבת להיות לבד, צריכה לפתוח את עצמה.","https://www.penguinrandomhouse.com/books/803431/school-bus-graveyard-volume-1-by-red/9798217122875"],
+["שיר","Another Brick in the Wall","פינק פלויד","שיר מתוך האלבום The Wall משנת 1979. מקהלת ילדים שרה נגד מערכת חינוך נוקשה שמעצבת את כולם באותו אופן, כמו לבנים בקיר. הקיר הוא גם מה שהאדם בונה סביב עצמו כדי שלא יפגעו בו.","https://youtu.be/HrxX9TBj2zY?si=ehKEzzgdbKbJ6Y2w"],
+["סרט","המופע של טרומן","פיטר וויר, 1998","טרומן בורבנק חי בעיירה מושלמת, ובאחד הימים מגלה שכל חייו הם תוכנית טלוויזיה, ושכל האנשים סביבו שחקנים. הסרט שואל מה נשאר מאדם כשהכול סביבו מבוים.",Y("The Truman Show official trailer")],
+["ציור","האדם עם התפוח","רנה מגריט, 1964","דיוקן עצמי של הצייר: איש בחליפה וכובע מגבעת ותפוח ירוק שמסתיר לו את הפנים. מגריט אמר שמה שאנחנו רואים תמיד מסתיר משהו אחר, ושאנחנו רוצים לראות מה שמסתתר.","https://he.wikipedia.org/w/index.php?search=%D7%94%D7%90%D7%93%D7%9D%20%D7%A2%D7%9D%20%D7%94%D7%AA%D7%A4%D7%95%D7%97%20%D7%9E%D7%92%D7%A8%D7%99%D7%98"],
+["סדרה","המקום הטוב","מייקל שור, 2016","אלינור מתעוררת אחרי המוות במקום הטוב, ומבינה שהיא שם בטעות. היא מציגה את עצמה כאדם טוב כדי שלא יגלו, ובינתיים מנסה לשפר את עצמה באמת.","https://youtu.be/29iKAAeRvI4?si=YhsnlLhWvkFx4odD"],
+["סרט ישראלי","תיכון מגשימים","עמית אולמן, 2026","אופרת ראפ בתיכון, שהתחילה כמחזמר. יואב עובר לתיכון חדש ורוצה להשתלב, ומתאמן אצל מנטור מסתורי לקראת אליפות ראפ. בדרך הוא צריך למצוא את הקול האמיתי שלו ולא רק את מה שיעזור לו להתקבל.","https://youtu.be/BApO8FhXZ1g?si=AadihN6vBmzhsg2S"],
+["ציור","הבן הנענש","ז'אן־בטיסט גרז, 1778","סצנה משפחתית דרמטית מהמאה ה־18, שבה כל אחת מהדמויות מביעה רגש בצורה מוגזמת וכמעט תיאטרלית. הציור מראה איך משפחה מציגה את הכאב שלה כלפי חוץ.",H("הבן הנענש גרז")],
+["שיר","סטריאוטיפי","ציפורלה","קליפ של להקת ציפורלה שמדבר על סטריאוטיפים, על התוויות שמדביקים לנו ועל איך זה מרגיש לגדול לתוך תפקיד שמישהו אחר כתב. משתמשים בו גם בשיעורים בבתי ספר.","https://youtu.be/y5UyOcIY0Ag?si=f2mbAW2dJBAUpQAW"],
+["סדרה ישראלית","מועדון החנונים","","סדרת נוער ישראלית על יותם, חנון שמקים עם חבריו מועדון עם ספר חוקים. בבית הספר יש חלוקה ברורה לבריונים, חנונים ומקובלים, והסדרה בודקת מה קורה כשהקבוצות האלה נפגשות.","https://youtu.be/KiVOrS-6WPQ?si=kekUf8e3oMFTDO1x"],
+["צילום","Untitled Film Stills","סינדי שרמן, 1977","סדרה של כ־70 תצלומים בשחור־לבן שבהם שרמן מצטלמת בדמויות נשיות, כמו מסרטים ישנים. היא לא מצלמת סרט, אלא את התבנית של האישה שכולנו מכירים.",H("סינדי שרמן")],
+["סרט","Mean Girls","מארק ווטרס, 2004","קיידי עוברת מאפריקה לתיכון אמריקאי, ומתקבלת לחבורת הבנות הפופולריות, הפלסטיקס. כדי להתקבל היא משנה את איך שהיא נראית ומתנהגת, ומאבדת את עצמה בדרך.","https://youtu.be/F78D35UlgZQ?si=atXk3kt03jAIYZX2"],
+["סרט","הקול בראש 2","קלסי מאן, 2024","ריילי בת 13 ורגשות חדשים נכנסים לראשה, ביניהם חרדה ובושה. החרדה בונה לה אני חדש, כזה שיתקבל בקבוצה, והאני האמיתי נדחק הצידה.","https://youtu.be/LEjhY15eCx0?si=ax_J-mmf3iHRi-98"],
+["סדרה","Never Have I Ever","מינדי קלינג, 2020","דווי, נערה אמריקאית ממוצא הודי, רוצה להיות פופולרית ולהשאיר מאחור את השנה שבה אביה מת. היא מתעסקת בכל דבר חוץ מהצער, והוא מתפרץ בכל מקום.","https://youtu.be/6b0XhByYzv4?si=FWw-qsuc74GQ4pOP"],
+["שיר","Jealousy, Jealousy","אוליביה רודריגו, 2023","שיר על קנאה והשוואה לאנשים שנראים מושלמים ברשתות, ועל ההבנה שאנחנו רואים רק את מה שהם בוחרים להראות.","https://youtu.be/Z-9gQjUZMm0?si=l5CMPxdDkjtr7BNg"],
+["מאמר","הסתרת רגשות אצל נערים","מגן אס ווילי ואחרים","מאמר מחקרי על הסיבות שנערים מסתירים רגשות, כמו הציפייה להיראות חזקים, והמחיר הנפשי של זה.","https://pmc.ncbi.nlm.nih.gov/articles/PMC9791326/"],
+["צילום","Brooklyn Gang","ברוס דיוידסון, 1959","סדרה של תצלומים של חבורת נערים בברוקלין, הג'וקרס, שצילם דיוידסון במשך כמה חודשים. הם נראים קשוחים וחזקים, אבל התצלומים מראים גם צעירים שמחפשים שייכות.",H("ברוס דיוידסון")],
+["סרט","Pitch Perfect","ג'ייסון מור, 2012","בקה מתחילה לימודים באוניברסיטה ובעצם רוצה להיות מפיקה מוזיקלית, אבל נדחפת להצטרף ללהקה אקפלית של בנות, הבלאס. הלהקה מקפידה על חליפות אחידות, שירים ישנים וסדר קבוע, והיא צריכה להחליט אם להשתלב או להישאר מי שהיא.","https://youtu.be/s_cJ7WmDzIQ?si=m3XAI3l0Es1KiRxQ"],
+["סרט","קלולס","איימי הקרלינג, 1995","צ'ר, נערה עשירה ופופולרית בבברלי הילס, מנהלת את חיי כולם ובטוחה שהיא יודעת הכול. בהמשך מתברר שהיא לא מבינה אפילו את עצמה, ושמאחורי הביטחון יש חיפוש.","https://youtu.be/dhziQHFVa7Q?si=f_nAAGyeRgUx9RUz"],
+["סדרה ישראלית","השיר שלנו","2004","טלנובלה מוזיקלית על נינט, בחורה מקריית גת שמגיעה לאקדמיה למוזיקה שמלאה בצעירים מיוחסים. היא מצליחה בזכות הכישרון, אבל צריכה למצוא את מקומה בין אנשים שמסתכלים עליה מלמעלה.","https://youtu.be/BxqGjOxqLnQ?si=rlaqhaqd7FYKyT5m"],
+["שיר","ויקיפדיה","חנן בן ארי, 2017","שיר מחאה נגד סטריאוטיפים ודעות קדומות כלפי קבוצות בחברה הישראלית וכלפי בן ארי עצמו, שמקובל לראות בו זמר דתי. בן ארי אמר שהוא לא רוצה להיות הנציג של אף אחד, ושמכניסים אנשים למסגרות צרות. השם ויקיפדיה מתייחס למה שכתוב עליך שם בשורה אחת, לעומת מי שאתה באמת.","https://www.srugim.co.il/?p=198468"]
+];
+var g=document.getElementById("g");
+D.forEach(function(d){
+var c=document.createElement("div");c.className="card";c.setAttribute("role","button");c.tabIndex=0;
+c.innerHTML='<div class="in"><div class="f"><div><div class="type"></div><h2></h2><div class="by"></div></div><div class="hint">לחצי כדי להפוך ↻</div></div><div class="b"><p></p><a target="_blank" rel="noopener">למקור ←</a><span class="u"></span><button type="button" class="cp">העתקת הקישור</button></div></div>';
+c.querySelector(".type").textContent=d[0];
+c.querySelector("h2").textContent=d[1];
+c.querySelector(".by").textContent=d[2];
+c.querySelector("p").textContent=d[3];
+var a=c.querySelector("a");
+var isV=/סרט|סדרה/.test(d[0]);
+a.textContent=d[0]=="שיר"?"להאזנה לשיר ←":isV?"לטריילר ←":"למקור ←";
+a.href=d[4];c.querySelector(".u").textContent=d[4];
+a.addEventListener("click",function(e){e.stopPropagation()});
+var cp=c.querySelector(".cp");
+cp.addEventListener("click",function(e){e.stopPropagation();var done=function(){cp.textContent="הועתק ✓"};var fb=function(){var t=document.createElement("textarea");t.value=d[4];document.body.appendChild(t);t.select();try{document.execCommand("copy");done()}catch(x){cp.textContent="סמני והעתיקי את הכתובת"}document.body.removeChild(t)};try{navigator.clipboard.writeText(d[4]).then(done,fb)}catch(x){fb()}});
+c.addEventListener("click",function(){c.classList.toggle("flip")});
+c.addEventListener("keydown",function(e){if(e.target===c&&(e.key==="Enter"||e.key===" ")){e.preventDefault();c.classList.toggle("flip")}});
+g.appendChild(c);
+});
+</script>
+</body>
+</html>
